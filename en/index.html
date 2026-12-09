@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Victor KHAL — Avocat à la Cour, Paris Bar</title>
+<meta name="claude:search" content="One-screen showcase website for a Paris lawyer. It opens on a black intro with a monogram logo, then fades to a full-screen looping video of a Paris monument with the name in large serif capitals. Overlay panels show practice areas with photos, contact details and legal notice. Law firm landing page, vitrine site.">
+
+<meta name="description" content="Victor KHAL, avocat (attorney at law) admitted to the Paris Bar. Criminal law, contract law, employment law. Understand, defend and support.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="canonical" href="https://khal.fr/en/">
+<link rel="alternate" hreflang="fr" href="https://khal.fr/">
+<link rel="alternate" hreflang="en" href="https://khal.fr/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Victor KHAL — Avocat à la Cour">
+<meta property="og:title" content="Victor KHAL — Avocat à la Cour, Paris Bar">
+<meta property="og:description" content="Criminal law, contract law, employment law. Understand, defend and support.">
+<meta property="og:url" content="https://khal.fr/en/">
+<meta property="og:image" content="https://khal.fr/assets/og-accueil.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LegalService", "@id": "https://khal.fr/#cabinet", "name": "Victor KHAL — Avocat", "url": "https://khal.fr/", "image": "https://khal.fr/assets/og-accueil.jpg", "email": "contact@khal.fr", "telephone": "+33652216617", "address": {"@type": "PostalAddress", "streetAddress": "41 rue Étienne Marcel", "postalCode": "75001", "addressLocality": "Paris", "addressCountry": "FR"}, "areaServed": {"@type": "Country", "name": "France"}, "availableLanguage": ["fr", "en"], "knowsAbout": ["Droit pénal", "Droit pénal des affaires", "Droit de la presse", "Droit des contrats", "Droit commercial", "Baux d'habitation et commerciaux", "Copropriété", "Droit de la consommation", "Droit du travail", "Portage salarial"], "founder": {"@id": "https://khal.fr/#victor-khal"}}, {"@type": "Person", "@id": "https://khal.fr/#victor-khal", "name": "Victor KHAL", "jobTitle": "Avocat au Barreau de Paris", "url": "https://khal.fr/", "image": "https://khal.fr/assets/portrait.webp", "worksFor": {"@id": "https://khal.fr/#cabinet"}, "memberOf": {"@type": "Organization", "name": "Barreau de Paris"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Aix-Marseille Université"}, {"@type": "CollegeOrUniversity", "name": "Université du Maine"}], "knowsAbout": ["Droit pénal", "Droit du travail", "Droit des contrats"]}]}</script>
+<script data-goatcounter="https://khal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+<link rel="icon" type="image/svg+xml" href="../assets/monogramme-noir.svg">
+<link rel="preload" href="../assets/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/logo-blanc.svg" as="image">
+<style>
+@font-face{font-family:"Cormorant";src:url(../assets/cormorant-garamond-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(../assets/cormorant-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Jost";src:url(../assets/jost-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Jost";src:url(../assets/jost-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+
+:root{--ink:#0b0b0b;--paper:#f4f1ec;--muted:rgba(244,241,236,.72);--line:rgba(244,241,236,.28);
+  --serif:"Cormorant",Georgia,"Times New Roman",serif;--sans:"Jost",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--ink);color:var(--paper);overflow:hidden}
+body{font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ---------- Intro ---------- */
+.intro{position:fixed;inset:0;z-index:50;background:var(--ink);display:grid;place-items:center;
+  transition:opacity 1.1s ease, visibility 0s linear 1.1s}
+.intro img{width:min(260px,52vw);height:auto;opacity:0;transform:translateY(8px);
+  animation:logoIn 1.2s .25s cubic-bezier(.2,.7,.2,1) forwards}
+.intro.done{opacity:0;visibility:hidden}
+@keyframes logoIn{to{opacity:1;transform:none}}
+
+/* ---------- Hero ---------- */
+.hero{position:fixed;inset:0;overflow:hidden}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero video{transform:scale(1.06);transition:transform 6s cubic-bezier(.2,.6,.2,1)}
+body.ready .hero video{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 40% at 50% 50%,rgba(0,0,0,.28),rgba(0,0,0,0) 70%),
+    linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.14) 28%,rgba(0,0,0,.2) 60%,rgba(0,0,0,.62) 100%)}
+
+.title{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 6vw}
+.title h1{font-family:var(--serif);font-weight:300;font-size:clamp(46px,9.5vw,150px);line-height:.95;letter-spacing:.06em;text-transform:uppercase;
+  text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.title .role{margin-top:clamp(14px,2.2vw,26px);font-size:clamp(11px,1.05vw,14px);letter-spacing:.42em;text-transform:uppercase;color:var(--muted)}
+.title .tag{margin-top:clamp(18px,3vw,34px);font-family:var(--serif);font-style:normal;font-size:clamp(19px,2vw,26px);color:var(--paper);opacity:.92}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity 1.2s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+body.ready .reveal{opacity:1;transform:none}
+body.ready .d1{transition-delay:.15s} body.ready .d2{transition-delay:.45s} body.ready .d3{transition-delay:.75s} body.ready .d4{transition-delay:1s}
+
+/* ---------- Bars ---------- */
+.top,.bottom{position:fixed;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;
+  padding:0 clamp(18px,3vw,40px)}
+.top{top:0;height:clamp(64px,8vh,84px);padding-top:env(safe-area-inset-top)}
+.top .mono img{display:block;height:clamp(34px,4.2vh,44px);width:auto}
+.top nav{display:flex;gap:clamp(18px,3vw,40px)}
+.link{font-size:12px;letter-spacing:.28em;text-transform:uppercase;padding:8px 0;position:relative}
+.link::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:currentColor;transition:right .4s ease}
+.lang{display:inline-flex;align-items:center;opacity:.9}
+.lang::after{display:none}
+.flag{display:block;width:24px;height:auto;aspect-ratio:2/1;outline:1px solid rgba(244,241,236,.35);transition:transform .3s}
+.lang:hover .flag{transform:scale(1.12)}
+.link:hover::after,.link:focus-visible::after{right:0}
+.bottom{bottom:0;height:auto;padding-bottom:calc(22px + env(safe-area-inset-bottom));padding-top:16px;
+  font-size:12px;letter-spacing:.14em;color:var(--muted);gap:12px}
+.bottom a:hover{color:var(--paper)}
+.bottom .sep{opacity:.5}
+.bottom .row{display:flex;gap:14px;flex-wrap:wrap}
+
+/* ---------- Panels ---------- */
+.panel{position:fixed;inset:0;z-index:20;background:rgba(10,10,10,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  opacity:0;visibility:hidden;transition:opacity .6s ease,visibility 0s linear .6s;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.panel.open{opacity:1;visibility:visible;transition:opacity .6s ease}
+.panel .inner{min-height:100%;display:flex;flex-direction:column;justify-content:center;
+  padding:clamp(90px,12vh,120px) clamp(20px,5vw,72px) clamp(40px,8vh,80px);max-width:1280px;margin:0 auto}
+.panel h2{font-family:var(--serif);font-weight:300;font-size:clamp(34px,5vw,64px);letter-spacing:.05em;text-transform:uppercase;margin-bottom:clamp(26px,4vh,48px);text-align:center}
+.close{position:fixed;background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:10px 14px !important;top:calc(clamp(18px,3vh,26px) + env(safe-area-inset-top));right:clamp(18px,3vw,40px);z-index:21;
+  font-size:12px;letter-spacing:.28em;text-transform:uppercase;padding:10px 0;opacity:0;visibility:hidden;transition:opacity .4s}
+.panel.open ~ .close,.close.show{opacity:1;visibility:visible}
+
+.domains{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,36px)}
+.card{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.panel.open .card{opacity:1;transform:none}
+.panel.open .card:nth-child(2){transition-delay:.12s}.panel.open .card:nth-child(3){transition-delay:.24s}
+.card figure{aspect-ratio:4/5;overflow:hidden;max-height:46vh}
+.card img{width:100%;height:100%;object-fit:cover;filter:saturate(.85);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.04)}
+.card h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2vw,28px);letter-spacing:.06em;text-transform:uppercase;margin:20px 0 10px}
+.card ul{list-style:none;color:var(--muted);font-size:15px;line-height:1.85}
+
+.contact{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.contact figure{aspect-ratio:3/4;overflow:hidden;max-height:70vh}
+.contact img,.contact video{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.pres{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.pres figure{aspect-ratio:3/4;overflow:hidden;max-height:74vh}
+.pres img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.pres .h{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4.4vw,58px);letter-spacing:.04em;text-transform:uppercase;line-height:1}
+.pres .r{margin-top:12px;font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:var(--muted)}
+.bio{margin-top:clamp(24px,4vh,40px);max-width:560px}
+.bio p{font-family:var(--serif);font-size:clamp(19px,1.5vw,21px);line-height:1.6;color:rgba(244,241,236,.92);text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.bio p+p{margin-top:.9em}
+.contact .h{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4.4vw,58px);letter-spacing:.04em;text-transform:uppercase;line-height:1}
+.contact .r{margin-top:12px;font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:var(--muted)}
+.contact dl{margin-top:clamp(28px,5vh,48px);display:grid;gap:22px}
+.contact dt{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.contact dd{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px)}
+.contact dd a{border-bottom:1px solid var(--line);transition:border-color .3s}
+.contact dd a:hover{border-color:var(--paper)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(26px,4vh,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;border:1px solid var(--line);transition:background .3s,color .3s,border-color .3s}
+.btn:hover{border-color:var(--paper)}
+.btn.primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.btn.primary:hover{background:transparent;color:var(--paper)}
+.legal a{border-bottom:1px solid var(--line)}
+.legal-link{margin-top:clamp(28px,5vh,44px);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.legal-link:hover{color:var(--paper)}
+
+.legal .inner{max-width:760px;justify-content:flex-start}
+.legal h2{text-align:left}
+.legal h4{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin:26px 0 8px;font-weight:400}
+.legal p{font-size:15px;line-height:1.75;color:rgba(244,241,236,.86)}
+
+.pubs{display:grid;gap:clamp(14px,2vh,22px);max-width:980px;margin:0 auto;width:100%}
+.pub{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center;
+  padding:clamp(12px,1.6vh,18px) 0;border-top:1px solid var(--line);opacity:0;transform:translateY(16px);
+  transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.pub:last-child{border-bottom:1px solid var(--line)}
+.panel.open .pub{opacity:1;transform:none}
+.panel.open .pub:nth-child(2){transition-delay:.1s}.panel.open .pub:nth-child(3){transition-delay:.2s}
+.pub figure{aspect-ratio:16/10;overflow:hidden}
+.pub img{width:100%;height:100%;object-fit:cover;filter:saturate(.8);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.pub:hover img{transform:scale(1.04)}
+.pmeta{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.pub h3{font-family:var(--serif);font-weight:400;font-size:clamp(18px,1.6vw,23px);line-height:1.25;letter-spacing:.02em;margin:10px 0 12px;text-wrap:balance}
+.sum{font-family:var(--serif);font-size:clamp(16px,1.25vw,18px);line-height:1.55;color:rgba(244,241,236,.82);margin:-2px 0 14px;max-width:62ch;text-align:justify;hyphens:auto}
+.read{font-size:11px;letter-spacing:.28em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:3px;transition:border-color .3s}
+.pub:hover .read{border-color:var(--paper)}
+
+@media (max-width:820px){
+  .domains{grid-template-columns:1fr;max-width:460px;margin:0 auto}
+  .card figure{aspect-ratio:16/10}
+  .pub{grid-template-columns:1fr;gap:14px;padding:18px 0}
+  .pub figure{aspect-ratio:16/8}
+  .pub h3{font-size:19px}
+  .top nav{gap:14px}
+  .link{font-size:11px;letter-spacing:.18em}
+  .contact{grid-template-columns:1fr;max-width:460px;margin:0 auto;text-align:center}
+  .actions{justify-content:center}
+  .pres{grid-template-columns:1fr;max-width:460px;margin:0 auto}
+  .pres figure{aspect-ratio:4/5;max-height:none;width:min(100%,calc(56vh * 4 / 5));justify-self:center;margin:0 auto}
+  .pres .ptext{text-align:center}
+  .bio{text-align:left}
+  .bio p{font-size:18px}
+  .contact figure{aspect-ratio:4/5;max-height:none;width:min(100%,calc(52vh * 4 / 5));justify-self:center;margin:0 auto}
+  .bottom{flex-direction:column;align-items:center;text-align:center;font-size:11px}
+  .bottom .row{justify-content:center}
+  .bottom .addr{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;transition-delay:0s!important}
+}
+@media (max-width:480px){
+  .top{height:auto;padding-top:calc(14px + env(safe-area-inset-top));align-items:flex-start}
+  .top .mono img{height:32px}
+  .top nav{flex-wrap:wrap;justify-content:flex-end;gap:2px 14px;max-width:240px}
+  .link{font-size:10.5px;letter-spacing:.16em;padding:6px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <img src="../assets/logo-blanc.svg" alt="">
+</div>
+
+<main class="hero">
+  <img class="poster" src="../assets/poster.webp" alt="" aria-hidden="true">
+  <video id="bg" autoplay muted loop playsinline preload="auto" poster="../assets/poster.webp" aria-hidden="true">
+    <source src="../assets/facade.webm" type="video/webm">
+    <source src="../assets/facade.mp4" type="video/mp4">
+  </video>
+  <div class="title">
+    <h1 class="reveal d1">Victor Khal</h1>
+    <p class="role reveal d2">Avocat à la Cour · Paris</p>
+    <p class="tag reveal d3">understand, defend and support</p>
+  </div>
+</main>
+
+<header class="top reveal d4">
+  <a class="mono" href="index.html" aria-label="Victor KHAL — home"><img src="../assets/monogramme-blanc.svg" alt="VK"></a>
+  <nav>
+    <button class="link" data-open="presentation">About</button>
+    <button class="link" data-open="expertise">Expertise</button>
+    <button class="link" data-open="publications">Publications</button>
+    <button class="link" data-open="contact">Contact</button>
+    <a class="link lang" href="../" hreflang="fr" lang="fr" aria-label="Version française" title="Français"><svg class="flag" viewBox="0 0 3 2" width="24" height="16" aria-hidden="true"><rect width="1" height="2" fill="#002395"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ED2939"/></svg></a>
+  </nav>
+</header>
+
+<footer class="bottom reveal d4">
+  <div class="row"><span class="addr">41 rue Étienne Marcel, 75001 Paris</span></div>
+  <div class="row">
+    <a href="mailto:contact@khal.fr">contact@khal.fr</a><span class="sep">·</span><a href="tel:+33652216617">+33 6 52 21 66 17</a>
+  </div>
+</footer>
+
+<section class="panel" id="presentation" aria-label="About" aria-hidden="true">
+  <div class="inner">
+    <div class="pres">
+      <figure><img src="../assets/portrait.webp" alt="Victor KHAL in his gown at the Paris courthouse" loading="lazy"></figure>
+      <div class="ptext">
+        <p class="h">Victor Khal</p>
+        <div class="bio">
+          <p>Admitted to the Paris Bar in 2020, Victor KHAL founded his practice after several years of experience within the courts and at renowned law firms.</p>
+          <p>He holds a Master 1 in Private Law and Criminal Sciences (Aix-Marseille University) and a Master 2 in Civil and Commercial Litigation (Université du Maine). He practises mainly in criminal law, employment law and contract law.</p>
+          <p>He advises and represents individuals, companies and executives with rigour, restraint and a practical knowledge of the French judicial system.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="expertise" aria-label="Expertise" aria-hidden="true">
+  <div class="inner">
+    <h2>Expertise</h2>
+    <div class="domains">
+      <article class="card">
+        <figure><img src="../assets/penal.webp" alt="Staircase and chequered floor at the courthouse" loading="lazy"></figure>
+        <h3>Criminal law</h3>
+        <ul><li>General and white-collar criminal law</li><li>Press and media law</li></ul>
+      </article>
+      <article class="card">
+        <figure><img src="../assets/contrats.webp" alt="Chessboard" loading="lazy"></figure>
+        <h3>Contract law</h3>
+        <ul><li>Commercial law</li><li>Residential and commercial leases</li><li><i lang="fr">Copropriété</i></li><li>Consumer law</li></ul>
+      </article>
+      <article class="card">
+        <figure><img src="../assets/travail.webp" alt="Parisian buildings at dusk" loading="lazy"></figure>
+        <h3>Employment law</h3>
+        <ul><li>Employees</li><li><i lang="fr">Portage salarial</i></li><li>Freelancers</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="publications" lang="fr" aria-label="Publications" aria-hidden="true">
+  <div class="inner">
+    <h2>Publications</h2>
+    <div class="pubs">
+      <a class="pub" href="../publications/detention-provisoire-comparution-immediate.html">
+        <figure><img src="../assets/pub-detention.webp" alt="" loading="lazy"></figure>
+        <div>
+          <p class="pmeta">Droit pénal · 9 novembre 2023</p>
+          <h3>LE PLACEMENT EN DÉTENTION PROVISOIRE D’UNE PERSONNE DEVANT ÊTRE JUGÉE EN COMPARUTION IMMÉDIATE <span style="white-space:nowrap">EXIGE-T-IL</span> L’EXAMEN DE L’EXISTENCE D’INDICES GRAVES OU CONCORDANTS&nbsp;? OU BIEN DE CHARGES SUFFISANTES&nbsp;?</h3>
+          <span class="read">Lire l'article →</span>
+        </div>
+      </a>
+      <a class="pub" href="../publications/cheque-vole-falsifie-remboursement-banque.html">
+        <figure><img src="../assets/pub-cheque.webp" alt="" loading="lazy"></figure>
+        <div>
+          <p class="pmeta">Droit bancaire · 13 janvier 2023</p>
+          <h3>DANS QUEL CAS VOTRE BANQUE DOIT-ELLE VOUS REMBOURSER VOTRE CHÈQUE VOLÉ ET FALSIFIÉ&nbsp;?</h3>
+          <span class="read">Lire l'article →</span>
+        </div>
+      </a>
+      <a class="pub" href="../publications/acheteur-professionnel-resolution-vente.html">
+        <figure><img src="../assets/pub-acheteur.webp" alt="" loading="lazy"></figure>
+        <div>
+          <p class="pmeta">Droit des contrats · 18 octobre 2022</p>
+          <h3>LES ACTIONS PERMETTANT À L’ACHETEUR PROFESSIONNEL INSATISFAIT D’OBTENIR LA RÉSOLUTION DE LA VENTE</h3>
+          <span class="read">Lire l'article →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="contact" aria-label="Contact" aria-hidden="true">
+  <div class="inner">
+    <div class="contact">
+      <figure><video id="cvid" muted loop playsinline preload="none" poster="../assets/contact-poster.webp" aria-hidden="true"><source src="../assets/contact.webm" type="video/webm"><source src="../assets/contact.mp4" type="video/mp4"></video></figure>
+      <div>
+        <p class="h">Victor Khal</p>
+        <p class="r">Avocat à la Cour</p>
+        <dl>
+          <div><dt>Address</dt><dd><a href="https://maps.apple.com/?q=41+rue+%C3%89tienne+Marcel+75001+Paris" target="_blank" rel="noopener">41 rue Étienne Marcel, 75001 Paris</a></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:contact@khal.fr">contact@khal.fr</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+33652216617">+33 6 52 21 66 17</a></dd></div>
+        </dl>
+        <div class="actions">
+          <a class="btn" href="mailto:contact@khal.fr?subject=Appointment%20request&amp;body=Dear%20Ma%C3%AEtre%20KHAL%2C%0D%0A%0D%0AI%20would%20like%20to%20schedule%20an%20appointment%20with%20you.%0D%0A%0D%0AFull%20name%3A%0D%0APhone%3A%0D%0ASubject%20of%20the%20request%3A%0D%0AAvailability%3A%0D%0A%0D%0AKind%20regards%2C%0D%0A">Book an appointment</a>
+          <a class="btn" href="../assets/victor-khal.vcf" download="Victor KHAL.vcf">Save contact</a>
+        </div>
+        <button class="legal-link" data-open="mentions">Legal notice</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel legal" id="mentions" aria-label="Legal notice" aria-hidden="true">
+  <div class="inner">
+    <h2>Legal notice</h2>
+    <h4>Publisher</h4>
+    <p>Victor KHAL, avocat registered with the Paris Bar.<br>41 rue Étienne Marcel, 75001 Paris, France — contact@khal.fr — +33 6 52 21 66 17.<br>SIRET: 843 097 254 00042.<br>Publication director: Victor KHAL.</p>
+    <h4>Regulated profession</h4>
+    <p>Avocat subject to the <i lang="fr">Règlement intérieur national de la profession d’avocat</i> (RIN) and to the <i lang="fr">règlement intérieur</i> of the Paris Bar.</p>
+    <h4>Consumer mediation</h4>
+    <p>In the event of a fee dispute, a consumer client may, after first making a written complaint to the lawyer, refer the matter free of charge to the <i lang="fr">Médiateur national de la consommation de la profession d’avocat</i>: 180 boulevard Haussmann, 75008 Paris — <a href="https://mediateur-consommation-avocat.fr" target="_blank" rel="noopener">mediateur-consommation-avocat.fr</a>.</p>
+    <h4>Hosting</h4>
+    <p>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Domain name registered with OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.</p>
+    <h4>Personal data</h4>
+    <p>This website sets no cookies. Anonymous, aggregated audience measurement (GoatCounter) is performed without cookies or personal data. Information sent by e-mail or phone is used solely to respond to your request.</p>
+  </div>
+</section>
+
+<button class="close" id="close" aria-label="Close">Close ✕</button>
+
+<script>
+(function(){
+  var intro=document.getElementById('intro'), body=document.body, v=document.getElementById('bg');
+  var seen=false; try{seen=sessionStorage.getItem('vk-intro')==='1'}catch(e){}
+  var hold = seen ? 0 : 2300;
+  function start(){
+    intro.classList.add('done'); body.classList.add('ready');
+    try{sessionStorage.setItem('vk-intro','1')}catch(e){}
+    if(v && v.paused){var p=v.play(); if(p&&p.catch)p.catch(function(){});}
+  }
+  if(seen){intro.style.transition='none'}
+  setTimeout(start, hold);
+
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches && v){v.removeAttribute('autoplay');v.pause()}
+
+  var close=document.getElementById('close'), current=null;
+  function open(id){
+    if(current) current.classList.remove('open'), current.setAttribute('aria-hidden','true');
+    current=document.getElementById(id); current.classList.add('open'); current.setAttribute('aria-hidden','false');
+    current.scrollTop=0; close.classList.add('show'); close.focus({preventScroll:true});
+    var cv=document.getElementById('cvid'); if(cv){ if(id==='contact'){var pp=cv.play(); if(pp&&pp.catch)pp.catch(function(){});} else cv.pause(); }
+  }
+  function shut(){ var cv=document.getElementById('cvid'); if(cv) cv.pause(); if(!current) return; current.classList.remove('open'); current.setAttribute('aria-hidden','true'); current=null; close.classList.remove('show'); }
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-open'))})});
+  close.addEventListener('click',shut);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()});
+  var h=(location.hash||'').slice(1); if(h && document.getElementById(h) && document.getElementById(h).classList.contains('panel')){ setTimeout(function(){open(h)}, seen?50:hold+300); }
+  document.querySelectorAll('.panel').forEach(function(p){p.addEventListener('click',function(e){if(e.target===p||e.target.classList.contains('inner'))shut()})});
+})();
+</script>
+</body>
+</html>
