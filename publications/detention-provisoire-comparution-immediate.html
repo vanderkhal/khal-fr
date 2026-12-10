@@ -74,6 +74,12 @@ article sup a{text-decoration:none;color:var(--soft)}
 .warn{font-style:italic;margin-top:2.4em !important;padding-top:1.2em;border-top:1px solid var(--rule);color:#4a453f}
 .credit{font-family:var(--sans) !important;font-size:12px !important;color:var(--soft);text-align:left !important;margin-top:.4em !important}
 
+.cta{max-width:768px;margin:0 auto;padding:0 clamp(20px,5vw,24px) 64px;text-align:center}
+.cta .in{border-top:1px solid var(--rule);padding-top:44px}
+.cta p{font-family:var(--serif);font-style:italic;font-size:clamp(19px,1.5vw,22px);color:#34302b;margin-bottom:22px}
+.cta a{display:inline-block;font-family:var(--sans);font-weight:400;font-size:12px;letter-spacing:.3em;text-transform:uppercase;text-decoration:none;
+  color:var(--ink);border:1px solid var(--ink);padding:16px 34px 15px;transition:background .25s,color .25s}
+.cta a:hover,.cta a:focus-visible{background:var(--ink);color:var(--paper)}
 .end{max-width:768px;margin:0 auto;padding:0 clamp(20px,5vw,24px) 80px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
   font-size:12px;letter-spacing:.24em;text-transform:uppercase}
 .end a{text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:4px}
@@ -157,6 +163,13 @@ footer a:hover{color:var(--paper)}
 <p class="sign">©2023 Victor KHAL.</p>
 <p class="credit">Photographie : Emiliano Bar / Unsplash.</p>
 </article>
+
+<section class="cta" aria-label="Prendre rendez-vous">
+  <div class="in">
+    <p>Une question sur votre situation&nbsp;?</p>
+    <a href="https://cal.com/victorkhal" target="_blank" rel="noopener">Prendre rendez-vous</a>
+  </div>
+</section>
 
 <nav class="end">
   <a href="../index.html#publications">← Toutes les publications</a>
