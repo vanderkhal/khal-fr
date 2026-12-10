@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://khal.fr/</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://khal.fr/</loc><lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://khal.fr/"/><xhtml:link rel="alternate" hreflang="en" href="https://khal.fr/en/"/></url>
-  <url><loc>https://khal.fr/en/</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://khal.fr/en/</loc><lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://khal.fr/"/><xhtml:link rel="alternate" hreflang="en" href="https://khal.fr/en/"/></url>
   <url><loc>https://khal.fr/publications/detention-provisoire-comparution-immediate.html</loc><lastmod>2023-11-09</lastmod></url>
-  <url><loc>https://khal.fr/publications/cheque-vole-falsifie-remboursement-banque.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://khal.fr/publications/acheteur-professionnel-resolution-vente.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://khal.fr/publications/cheque-vole-falsifie-remboursement-banque.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://khal.fr/publications/acheteur-professionnel-resolution-vente.html</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
